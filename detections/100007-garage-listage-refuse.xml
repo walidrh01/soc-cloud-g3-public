@@ -1,0 +1,14 @@
+<group name="pfa,garage,s3,">
+  <rule id="100007" level="6">
+    <decoded_as>json</decoded_as>
+    <field name="pfa_source">^garage_s3$</field>
+    <field name="pfa_method">^GET$</field>
+    <field name="pfa_path" type="pcre2">^/pfa-lab/?$</field>
+    <field name="pfa_status">^403$</field>
+    <field name="pfa_list_objects_v2">^1$</field>
+    <description>Listage S3 refusé sur pfa-lab depuis $(pfa_src_ip).</description>
+    <mitre>
+      <id>T1619</id>
+    </mitre>
+  </rule>
+</group>

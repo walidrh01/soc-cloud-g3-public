@@ -1,0 +1,13 @@
+<group name="pfa,garage,s3,">
+  <rule id="100008" level="8">
+    <decoded_as>json</decoded_as>
+    <field name="pfa_source">^garage_s3$</field>
+    <field name="pfa_method">^GET$</field>
+    <field name="pfa_path" type="pcre2">^/pfa-lab/document-leurre\.txt$</field>
+    <field name="pfa_status">^200$</field>
+    <description>Lecture réussie de l'objet leurre S3 depuis $(pfa_src_ip).</description>
+    <mitre>
+      <id>T1530</id>
+    </mitre>
+  </rule>
+</group>

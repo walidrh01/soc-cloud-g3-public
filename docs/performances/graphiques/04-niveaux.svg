@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1280" height="720" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1280" height="720"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-720)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1280" height="720" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="58" y="676" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 18px;fill: rgb(14%,32%,77%); stroke:none;" transform="translate(0,1352) scale(1,-1)">SOC CLOUD   /   PFA G3</text>
+			<text x="312" y="676" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 18px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,1352) scale(1,-1)">CONFIGURATION WAZUH</text>
+			<text x="1144.515625" y="676" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 18px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,1352) scale(1,-1)">04   /   05</text>
+			<path d="M 58,658 L 1222,658 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="56" y="602" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 40px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,1204) scale(1,-1)">Le niveau 7 regroupe 4 des 9 règles Wazuh</text>
+			<text x="58" y="560" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 23px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,1120) scale(1,-1)">Répartition des règles par niveau de gravité configuré. Chaque bloc représente une règle du laboratoire.</text>
+			<rect x="85" y="186" width="172" height="56" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(86%,90%,98%); fill-rule: evenodd;"/>
+			<text x="136.03955078125" y="206" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 22px;fill: rgb(9%,24%,47%); stroke:none;" transform="translate(0,412) scale(1,-1)">100003</text>
+			<text x="135.421875" y="260" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 22px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,520) scale(1,-1)">1 règle</text>
+			<text x="126.97314453125" y="151" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 22px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,302) scale(1,-1)">Niveau 5</text>
+			<text x="144.66357421875" y="123" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 18px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,246) scale(1,-1)">11,1 %</text>
+			<rect x="319" y="186" width="172" height="56" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(86%,90%,98%); fill-rule: evenodd;"/>
+			<text x="370.2490234375" y="206" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 22px;fill: rgb(9%,24%,47%); stroke:none;" transform="translate(0,412) scale(1,-1)">100007</text>
+			<text x="369.421875" y="260" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 22px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,520) scale(1,-1)">1 règle</text>
+			<text x="360.94091796875" y="151" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 22px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,302) scale(1,-1)">Niveau 6</text>
+			<text x="378.66357421875" y="123" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 18px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,246) scale(1,-1)">11,1 %</text>
+			<rect x="553" y="186" width="172" height="56" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<text x="605.720703125" y="206" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 22px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,412) scale(1,-1)">100001</text>
+			<rect x="553" y="245" width="172" height="56" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<text x="603.80859375" y="265" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 22px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,530) scale(1,-1)">100004</text>
+			<rect x="553" y="304" width="172" height="56" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<text x="604.00732421875" y="324" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 22px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,648) scale(1,-1)">100006</text>
+			<rect x="553" y="363" width="172" height="56" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<text x="604.00732421875" y="383" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 22px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,766) scale(1,-1)">100009</text>
+			<text x="598.58251953125" y="437" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 22px;fill: rgb(14%,32%,77%); stroke:none;" transform="translate(0,874) scale(1,-1)">4 règles</text>
+			<text x="595.1826171875" y="151" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 22px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,302) scale(1,-1)">Niveau 7</text>
+			<text x="612.66357421875" y="123" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 18px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,246) scale(1,-1)">44,4 %</text>
+			<rect x="787" y="186" width="172" height="56" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(86%,90%,98%); fill-rule: evenodd;"/>
+			<text x="838.03955078125" y="206" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 22px;fill: rgb(9%,24%,47%); stroke:none;" transform="translate(0,412) scale(1,-1)">100005</text>
+			<rect x="787" y="245" width="172" height="56" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(86%,90%,98%); fill-rule: evenodd;"/>
+			<text x="838.03955078125" y="265" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 22px;fill: rgb(9%,24%,47%); stroke:none;" transform="translate(0,530) scale(1,-1)">100008</text>
+			<text x="832.58251953125" y="319" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 22px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,638) scale(1,-1)">2 règles</text>
+			<text x="828.97314453125" y="151" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 22px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,302) scale(1,-1)">Niveau 8</text>
+			<text x="846.66357421875" y="123" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 18px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,246) scale(1,-1)">22,2 %</text>
+			<rect x="1021" y="186" width="172" height="56" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(86%,90%,98%); fill-rule: evenodd;"/>
+			<text x="1072.03955078125" y="206" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 22px;fill: rgb(9%,24%,47%); stroke:none;" transform="translate(0,412) scale(1,-1)">100002</text>
+			<text x="1071.421875" y="260" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 22px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,520) scale(1,-1)">1 règle</text>
+			<text x="1062.94091796875" y="151" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 22px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,302) scale(1,-1)">Niveau 9</text>
+			<text x="1080.66357421875" y="123" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 18px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,246) scale(1,-1)">11,1 %</text>
+			<path d="M 58,185 L 1222,185 Z" style="stroke: rgb(25%,36%,46%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 58,115 L 1222,115 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="58" y="73" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 22px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,146) scale(1,-1)">Les niveaux 7 à 9 regroupent 7 règles sur 9. Ces niveaux décrivent la gravité, pas la fréquence des alertes.</text>
+			<text x="58" y="31" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 17px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,62) scale(1,-1)">Source : neuf règles XML du projet SOC Cloud G3, vérifiées lors du rejeu du 18 décembre 2026.</text>
+		</g>
+	</g>
+</svg>

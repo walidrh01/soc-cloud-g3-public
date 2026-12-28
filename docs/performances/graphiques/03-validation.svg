@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1280" height="720" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1280" height="720"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-720)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1280" height="720" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="58" y="676" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 18px;fill: rgb(14%,32%,77%); stroke:none;" transform="translate(0,1352) scale(1,-1)">SOC CLOUD   /   PFA G3</text>
+			<text x="312" y="676" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 18px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,1352) scale(1,-1)">VALIDATION SYNTHÉTIQUE</text>
+			<text x="1144.8935546875" y="676" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 18px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,1352) scale(1,-1)">03   /   05</text>
+			<path d="M 58,658 L 1222,658 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="56" y="602" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 40px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,1204) scale(1,-1)">Les 9 règles réagissent comme prévu aux 38 événements</text>
+			<text x="58" y="560" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 23px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,1120) scale(1,-1)">Wazuh a déclenché la règle attendue dans les 10 cas positifs. Aucun des 28 contrôles ne l’a déclenchée.</text>
+			<rect x="58" y="508" width="17" height="17" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,46%); fill-rule: evenodd;"/>
+			<text x="86" y="510" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,1020) scale(1,-1)">Déclenchement attendu</text>
+			<rect x="393" y="508" width="17" height="17" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<text x="421" y="510" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,1020) scale(1,-1)">Contrôle ou préparation</text>
+			<text x="1017.88916015625" y="510" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,1020) scale(1,-1)">Un point par événement</text>
+			<rect x="56" y="450" width="1168" height="38" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,98%); fill-rule: evenodd;"/>
+			<text x="72" y="462" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,924) scale(1,-1)">100001</text>
+			<text x="184" y="462" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,924) scale(1,-1)">Refus répétés</text>
+			<text x="545" y="462" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,924) scale(1,-1)">T1110.001</text>
+			<circle cx="739" cy="470" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,46%); fill-rule: evenodd;"/>
+			<circle cx="782" cy="470" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<circle cx="825" cy="470" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<circle cx="868" cy="470" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<circle cx="911" cy="470" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<circle cx="954" cy="470" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<text x="1154.9443359375" y="462" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 21px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,924) scale(1,-1)">6 / 6</text>
+			<text x="72" y="423" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,846) scale(1,-1)">100002</text>
+			<text x="184" y="423" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,846) scale(1,-1)">Connexion après refus</text>
+			<text x="545" y="423" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,846) scale(1,-1)">T1078</text>
+			<circle cx="739" cy="431" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,46%); fill-rule: evenodd;"/>
+			<circle cx="782" cy="431" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<circle cx="825" cy="431" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<circle cx="868" cy="431" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<circle cx="911" cy="431" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<circle cx="954" cy="431" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<circle cx="997" cy="431" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<circle cx="1040" cy="431" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<text x="1154.9443359375" y="423" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 21px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,846) scale(1,-1)">8 / 8</text>
+			<rect x="56" y="372" width="1168" height="38" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,98%); fill-rule: evenodd;"/>
+			<text x="72" y="384" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,768) scale(1,-1)">100003</text>
+			<text x="184" y="384" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,768) scale(1,-1)">Création de compte</text>
+			<text x="545" y="384" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,768) scale(1,-1)">T1136</text>
+			<circle cx="739" cy="392" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,46%); fill-rule: evenodd;"/>
+			<circle cx="782" cy="392" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<circle cx="825" cy="392" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<text x="1154.9443359375" y="384" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 21px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,768) scale(1,-1)">3 / 3</text>
+			<text x="72" y="345" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,690) scale(1,-1)">100004</text>
+			<text x="184" y="345" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,690) scale(1,-1)">Modification des droits</text>
+			<text x="545" y="345" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,690) scale(1,-1)">T1098</text>
+			<circle cx="739" cy="353" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,46%); fill-rule: evenodd;"/>
+			<circle cx="782" cy="353" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,46%); fill-rule: evenodd;"/>
+			<circle cx="825" cy="353" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<circle cx="868" cy="353" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<circle cx="911" cy="353" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<text x="1154.9443359375" y="345" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 21px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,690) scale(1,-1)">5 / 5</text>
+			<rect x="56" y="294" width="1168" height="38" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,98%); fill-rule: evenodd;"/>
+			<text x="72" y="306" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,612) scale(1,-1)">100005</text>
+			<text x="184" y="306" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,612) scale(1,-1)">Suppression d’un instantané</text>
+			<text x="545" y="306" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,612) scale(1,-1)">T1490</text>
+			<circle cx="739" cy="314" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,46%); fill-rule: evenodd;"/>
+			<circle cx="782" cy="314" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<circle cx="825" cy="314" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<circle cx="868" cy="314" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<text x="1154.9443359375" y="306" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 21px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,612) scale(1,-1)">4 / 4</text>
+			<text x="72" y="267" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,534) scale(1,-1)">100006</text>
+			<text x="184" y="267" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,534) scale(1,-1)">Création d’un instantané</text>
+			<text x="545" y="267" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,534) scale(1,-1)">T1578.001</text>
+			<circle cx="739" cy="275" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,46%); fill-rule: evenodd;"/>
+			<circle cx="782" cy="275" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<circle cx="825" cy="275" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<text x="1154.9443359375" y="267" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 21px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,534) scale(1,-1)">3 / 3</text>
+			<rect x="56" y="216" width="1168" height="38" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,98%); fill-rule: evenodd;"/>
+			<text x="72" y="228" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,456) scale(1,-1)">100007</text>
+			<text x="184" y="228" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,456) scale(1,-1)">Listage S3 refusé</text>
+			<text x="545" y="228" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,456) scale(1,-1)">T1619</text>
+			<circle cx="739" cy="236" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,46%); fill-rule: evenodd;"/>
+			<circle cx="782" cy="236" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<circle cx="825" cy="236" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<text x="1154.9443359375" y="228" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 21px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,456) scale(1,-1)">3 / 3</text>
+			<text x="72" y="189" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,378) scale(1,-1)">100008</text>
+			<text x="184" y="189" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,378) scale(1,-1)">Lecture du leurre S3</text>
+			<text x="545" y="189" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,378) scale(1,-1)">T1530</text>
+			<circle cx="739" cy="197" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,46%); fill-rule: evenodd;"/>
+			<circle cx="782" cy="197" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<circle cx="825" cy="197" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<text x="1154.9443359375" y="189" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 21px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,378) scale(1,-1)">3 / 3</text>
+			<rect x="56" y="138" width="1168" height="38" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,98%); fill-rule: evenodd;"/>
+			<text x="72" y="150" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,300) scale(1,-1)">100009</text>
+			<text x="184" y="150" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,300) scale(1,-1)">Volume de lecture S3 élevé</text>
+			<text x="545" y="150" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,300) scale(1,-1)">T1530</text>
+			<circle cx="739" cy="158" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,46%); fill-rule: evenodd;"/>
+			<circle cx="782" cy="158" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<circle cx="825" cy="158" r="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<text x="1154.9443359375" y="150" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 21px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,300) scale(1,-1)">3 / 3</text>
+			<path d="M 58,115 L 1222,115 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="58" y="73" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 22px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,146) scale(1,-1)">Un contrôle peut déclencher une autre règle. La règle 100009 reçoit un résumé de volume déjà calculé.</text>
+			<text x="58" y="31" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 17px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,62) scale(1,-1)">Source : rapport de validation du 18 décembre 2026 à 01 h 22 UTC. Rejeu avec wazuh-logtest sur le serveur soc.</text>
+		</g>
+	</g>
+</svg>

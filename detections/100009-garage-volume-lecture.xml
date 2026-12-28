@@ -1,0 +1,12 @@
+<group name="pfa,garage,s3,">
+  <rule id="100009" level="7">
+    <decoded_as>json</decoded_as>
+    <field name="pfa_source">^garage_s3_volume$</field>
+    <field name="pfa_volume_status">^threshold_reached$</field>
+    <field name="pfa_bucket">^pfa-lab$</field>
+    <description>Volume de lecture S3 élevé sur pfa-lab : $(pfa_volume_bytes) octets depuis $(pfa_src_ip) en 60 secondes.</description>
+    <mitre>
+      <id>T1530</id>
+    </mitre>
+  </rule>
+</group>

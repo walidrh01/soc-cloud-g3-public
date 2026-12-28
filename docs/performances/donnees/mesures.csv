@@ -1,0 +1,10 @@
+Scénario;Règle;Essai;Détection (s);Alerte à ticket (s);Lecture à ticket (s);Ticket
+Lecture du leurre S3;100008;1;1,42;4,58;6,00;INC-0004
+Lecture du leurre S3;100008;2;1,43;0,57;2,00;INC-0005
+Lecture du leurre S3;100008;3;0,43;12,57;13,00;INC-0006
+Suppression d’un instantané;100005;1;14,01;;;
+Suppression d’un instantané;100005;2;13,04;;;
+Suppression d’un instantané;100005;3;15,06;;;
+Création d’un instantané;100006;1;28,00;;;
+Création d’un instantané;100006;2;29,03;;;
+Création d’un instantané;100006;3;29,05;;;

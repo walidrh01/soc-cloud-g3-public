@@ -1,0 +1,5 @@
+::ffff:192.0.2.30 - root@pam [17/12/2026:21:20:01 +0000] "GET /api2/extjs/access/acl HTTP/1.1" 200 25
+::ffff:192.0.2.30 - root@pam [17/12/2026:21:20:02 +0000] "PUT /api2/extjs/access/acl HTTP/1.1" 200 25
+::ffff:192.0.2.30 - root@pam [17/12/2026:21:20:03 +0000] "PUT /api2/extjs/access/acl HTTP/1.1" 403 25
+::ffff:192.0.2.30 - root@pam [17/12/2026:21:20:04 +0000] "PUT /api2/json/access/acl HTTP/1.1" 200 13
+::ffff:192.0.2.30 - root@pam [17/12/2026:21:20:05 +0000] "PUT /api2/extjs/access/users/demo@pve HTTP/1.1" 200 25

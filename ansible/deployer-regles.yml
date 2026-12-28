@@ -1,0 +1,103 @@
+---
+- name: Synchroniser les règles PFA sur le gestionnaire Wazuh
+  hosts: soc
+  gather_facts: false
+  become: true
+  vars:
+    dossier: /var/ossec/etc/rules
+    mitre_seul: false
+    motif: "{{ '10000[45]-*.xml' if mitre_seul | bool else '10000[1-9]-*.xml' }}"
+    regles: "{{ query('ansible.builtin.fileglob', playbook_dir + '/../detections/' + motif) | sort }}"
+    attendus: "{{ ['100004', '100005'] if mitre_seul | bool else range(100001, 100010) | map('string') | list }}"
+  tasks:
+    - name: Vérifier la liste des identifiants locaux
+      ansible.builtin.assert:
+        that:
+          - regles | map('basename') | map('truncate', 6, true, '', 0) | list == attendus
+
+    - name: Contrôler la configuration actuelle et rechercher les doublons
+      ansible.builtin.command: /var/ossec/bin/wazuh-analysisd -t
+      check_mode: false
+      changed_when: false
+      register: avant
+      failed_when: avant.rc != 0 or 'duplicat' in (avant.stdout + avant.stderr) | lower
+
+    - name: Identifier les fichiers présents avant la copie
+      ansible.builtin.stat:
+        path: "{{ dossier }}/{{ item | basename }}"
+      loop: "{{ regles }}"
+      register: initial
+      loop_control:
+        label: "{{ item | basename }}"
+
+    - name: Refuser les liens et les fichiers non ordinaires
+      ansible.builtin.assert:
+        that: not item.stat.exists or item.stat.isreg
+      loop: "{{ initial.results }}"
+      loop_control:
+        label: "{{ item.item | basename }}"
+
+    - name: Appliquer les règles et valider le résultat
+      block:
+        - name: Copier les règles avec sauvegarde des versions remplacées
+          ansible.builtin.copy:
+            src: "{{ item }}"
+            dest: "{{ dossier }}/{{ item | basename }}"
+            owner: root
+            group: wazuh
+            mode: '0640'
+            backup: true
+          loop: "{{ regles }}"
+          loop_control:
+            label: "{{ item | basename }}"
+          register: copie
+
+        - name: Valider les règles installées avant redémarrage
+          ansible.builtin.command: /var/ossec/bin/wazuh-analysisd -t
+          register: apres
+          changed_when: false
+          failed_when: apres.rc != 0 or 'duplicat' in (apres.stdout + apres.stderr) | lower
+          when: not ansible_check_mode and copie.changed
+
+        - name: Redémarrer uniquement si les règles ont changé
+          ansible.builtin.systemd_service:
+            name: wazuh-manager
+            state: restarted
+          when: not ansible_check_mode and copie.changed
+          register: redemarrage
+
+        - name: Vérifier que le gestionnaire est actif
+          ansible.builtin.command: systemctl is-active wazuh-manager
+          changed_when: false
+          check_mode: false
+      rescue:
+        - name: Restaurer les fichiers remplacés
+          ansible.builtin.copy:
+            remote_src: true
+            src: "{{ item.backup_file }}"
+            dest: "{{ dossier }}/{{ item.item | basename }}"
+            mode: preserve
+          loop: "{{ copie.results | default([]) }}"
+          loop_control:
+            label: "{{ item.item | basename }}"
+          when: not ansible_check_mode and item.backup_file is defined
+
+        - name: Retirer uniquement les règles ajoutées par cette exécution
+          ansible.builtin.file:
+            path: "{{ dossier }}/{{ item.item | basename }}"
+            state: absent
+          loop: "{{ copie.results | default([]) }}"
+          loop_control:
+            index_var: indice
+            label: "{{ item.item | basename }}"
+          when: not ansible_check_mode and item.changed and not initial.results[indice].stat.exists
+
+        - name: Relancer la configuration précédente si le redémarrage a été tenté
+          ansible.builtin.systemd_service:
+            name: wazuh-manager
+            state: restarted
+          when: not ansible_check_mode and redemarrage is defined and redemarrage is not skipped
+
+        - name: Signaler l’échec
+          ansible.builtin.fail:
+            msg: "Déploiement interrompu. Vérifier la tâche en échec et les droits des fichiers."

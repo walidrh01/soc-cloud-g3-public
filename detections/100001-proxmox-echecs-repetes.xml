@@ -1,0 +1,11 @@
+<group name="pfa,proxmox,authentication_failed,">
+  <rule id="100001" level="7" frequency="5" timeframe="60" ignore="60">
+    <if_matched_sid>87201</if_matched_sid>
+    <same_srcip />
+    <same_user />
+    <description>Échecs de connexion Proxmox répétés pour $(dstuser) depuis $(srcip).</description>
+    <mitre>
+      <id>T1110.001</id>
+    </mitre>
+  </rule>
+</group>

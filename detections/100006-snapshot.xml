@@ -1,0 +1,12 @@
+<group name="pfa,proxmox,">
+  <rule id="100006" level="7">
+    <decoded_as>json</decoded_as>
+    <field name="pfa_source">^proxmox_task$</field>
+    <field name="pfa_action">^qmsnapshot$</field>
+    <field name="pfa_result">^OK$</field>
+    <description>Snapshot réussi sur la VM témoin $(pfa_vm_id) par $(pfa_actor).</description>
+    <mitre>
+      <id>T1578.001</id>
+    </mitre>
+  </rule>
+</group>

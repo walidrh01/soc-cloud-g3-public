@@ -1,0 +1,10 @@
+[Unit]
+Description=Collecte des instantanés Proxmox toutes les 30 secondes
+
+[Timer]
+OnActiveSec=5s
+OnUnitActiveSec=30s
+AccuracySec=1s
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,164 @@
+---
+- name: Configurer les sources Wazuh et les collecteurs du laboratoire
+  hosts: lab
+  serial: 1
+  gather_facts: false
+  become: true
+  vars:
+    sources:
+      soc:
+        /var/log/pfa-proxmox.jsonl: json
+      pve-lab:
+        journald: journald
+        /var/log/pveproxy/access.log: syslog
+      data:
+        /var/log/nginx/pfa-s3.jsonl: json
+        /var/log/pfa-s3-volume.jsonl: json
+    wazuh: "{{ 'wazuh-manager' if inventory_hostname == 'soc' else 'wazuh-agent' }}"
+    collecteurs:
+      soc:
+        nom: pfa-proxmox
+        source: ../collecte/proxmox-snapshots.py
+        executable: pfa-proxmox-snapshots
+        repertoire: ../collecte
+      data:
+        nom: pfa-s3-volume
+        source: ../infra/garage/s3-volume.py
+        executable: pfa-s3-volume
+        repertoire: files
+    c: "{{ collecteurs[inventory_hostname] }}"
+
+  tasks:
+    - name: Vérifier le service Wazuh avant intervention
+      ansible.builtin.command: "systemctl is-active {{ wazuh }}"
+      changed_when: false
+      check_mode: false
+
+    - name: Vérifier les prérequis du SOC sans lire les secrets
+      ansible.builtin.command: "test -s {{ item }}"
+      loop:
+        - /etc/pfa-proxmox/api-token
+        - /etc/pfa-proxmox/pve-root-ca.pem
+      when: inventory_hostname == 'soc'
+      changed_when: false
+      check_mode: false
+
+    - name: Contrôler le proxy Garage déjà installé et son journal JSON
+      ansible.builtin.shell: |
+        set -eu
+        systemctl is-active garage
+        systemctl is-active nginx
+        nginx -t
+        nginx -T | grep -E '^[[:space:]]*access_log[[:space:]]+/var/log/nginx/pfa-s3[.]jsonl[[:space:]]+pfa_s3;'
+        test -f /var/log/nginx/pfa-s3.jsonl
+      when: inventory_hostname == 'data'
+      changed_when: false
+      check_mode: false
+
+    - name: Vérifier les journaux de Proxmox
+      ansible.builtin.shell: |
+        set -eu
+        systemctl is-active pvedaemon
+        systemctl is-active pveproxy
+        test -f /var/log/pveproxy/access.log
+      when: inventory_hostname == 'pve-lab'
+      changed_when: false
+      check_mode: false
+
+    - name: Détecter les doublons avant toute modification
+      pfa_sources:
+        sources: "{{ sources[inventory_hostname] }}"
+      check_mode: true
+      register: pre_controle
+      changed_when: false
+
+    - name: Afficher les sources manquantes
+      ansible.builtin.debug:
+        var: pre_controle.additions
+
+    - name: Déployer les collecteurs périodiques
+      when: inventory_hostname in collecteurs
+      block:
+        - name: Initialiser le journal de sortie seulement si absent
+          ansible.builtin.copy:
+            content: ""
+            dest: "/var/log/{{ c.nom }}.jsonl"
+            mode: '0640'
+            force: false
+
+        - name: Synchroniser le collecteur Python et ses unités systemd
+          ansible.builtin.copy:
+            content: "{{ lookup('ansible.builtin.file', playbook_dir + '/' + item.src, rstrip=false) }}"
+            dest: "{{ item.dest }}"
+            owner: root
+            group: root
+            mode: "{{ item.mode }}"
+            backup: true
+            validate: "{{ item.check | default(omit) }}"
+          loop:
+            - src: "{{ c.source }}"
+              dest: "/usr/local/bin/{{ c.executable }}"
+              mode: '0755'
+              check: >-
+                /usr/bin/python3 -c 'import ast,sys; ast.parse(open(sys.argv[1]).read())' %s
+            - src: "{{ c.repertoire }}/{{ c.nom }}.service"
+              dest: "/etc/systemd/system/{{ c.nom }}.service"
+              mode: '0644'
+            - src: "{{ c.repertoire }}/{{ c.nom }}.timer"
+              dest: "/etc/systemd/system/{{ c.nom }}.timer"
+              mode: '0644'
+          register: fichiers
+
+        - name: Activer la minuterie et recharger les unités modifiées
+          ansible.builtin.systemd_service:
+            name: "{{ c.nom }}.timer"
+            daemon_reload: "{{ fichiers.changed }}"
+            enabled: true
+            state: "{{ 'restarted' if fichiers.results[2].changed else 'started' }}"
+          when: not ansible_check_mode
+
+    - name: Configurer la collecte Wazuh
+      block:
+        - name: Ajouter les sources absentes et préserver les autres sections
+          pfa_sources:
+            sources: "{{ sources[inventory_hostname] }}"
+          register: configuration
+
+        - name: Redémarrer Wazuh seulement après modification du XML
+          ansible.builtin.systemd_service:
+            name: "{{ wazuh }}"
+            state: restarted
+          when: configuration.changed and not ansible_check_mode
+
+        - name: Confirmer le fonctionnement du service
+          ansible.builtin.command: "systemctl is-active {{ wazuh }}"
+          changed_when: false
+          check_mode: false
+      rescue:
+        - name: Restaurer le XML précédent si nécessaire
+          ansible.builtin.command:
+            argv: [cp, -p, --, "{{ configuration.backup_file }}", /var/ossec/etc/ossec.conf]
+          when: configuration.backup_file is defined
+        - name: Relancer Wazuh après restauration
+          ansible.builtin.systemd_service:
+            name: "{{ wazuh }}"
+            state: restarted
+          when: configuration.backup_file is defined
+        - ansible.builtin.fail:
+            msg: "Échec de la configuration Wazuh. Vérifier le journal du service."
+
+    - name: Contrôler le dernier cycle de collecte et la minuterie
+      ansible.builtin.shell: |
+        set -eu
+        systemctl is-active {{ c.nom }}.timer
+        systemctl is-enabled {{ c.nom }}.timer
+        systemctl show {{ c.nom }}.service -p Result -p ExecMainExitTimestamp
+        test "$(systemctl show {{ c.nom }}.service -p Result --value)" = success
+      when: inventory_hostname in collecteurs and not ansible_check_mode
+      changed_when: false
+      register: cycle
+
+    - name: Afficher le résultat du dernier cycle
+      ansible.builtin.debug:
+        var: cycle.stdout_lines
+      when: inventory_hostname in collecteurs and not ansible_check_mode

@@ -1,0 +1,71 @@
+{
+  "name": "SOC Cloud G3 | Détections Wazuh",
+  "domain": "enterprise-attack",
+  "versions": {
+    "navigator": "4.9.0",
+    "layer": "4.5"
+  },
+  "description": "Neuf règles et huit identifiants distincts. Les couleurs indiquent les preuves du laboratoire. Les associations décrivent des hypothèses à examiner. Une technique peut apparaître dans plusieurs tactiques.",
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true,
+    "expandedSubtechniques": "annotated"
+  },
+  "legendItems": [
+    {
+      "label": "Test synthétique",
+      "color": "#FCD68A"
+    },
+    {
+      "label": "Alerte réelle, nouveau marquage testé en simulation",
+      "color": "#99C6F6"
+    },
+    {
+      "label": "Alerte réelle avec marquage",
+      "color": "#77D9C7"
+    }
+  ],
+  "techniques": [
+    {
+      "techniqueID": "T1110.001",
+      "color": "#FCD68A",
+      "comment": "100001 · Proxmox · niveau 7 · Refus de connexion répétés. Test synthétique.\n"
+    },
+    {
+      "techniqueID": "T1078",
+      "color": "#FCD68A",
+      "comment": "100002 · Proxmox · niveau 9 · Connexion après plusieurs refus. Test synthétique.\n"
+    },
+    {
+      "techniqueID": "T1136",
+      "color": "#77D9C7",
+      "comment": "100003 · Proxmox · niveau 5 · Création de compte acceptée. Alerte réelle avec marquage.\n"
+    },
+    {
+      "techniqueID": "T1098",
+      "color": "#99C6F6",
+      "comment": "100004 · Proxmox · niveau 7 · Modification des permissions. Alerte réelle, nouveau marquage testé en simulation.\nWazuh affiche Persistence. Le journal HTTP ne précise pas le sens du changement de droits.\n"
+    },
+    {
+      "techniqueID": "T1490",
+      "color": "#99C6F6",
+      "comment": "100005 · Proxmox · niveau 8 · Suppression d’un instantané. Alerte réelle, nouveau marquage testé en simulation.\nWazuh affiche Impact. Une suppression isolée ne prouve pas une intention de bloquer la restauration.\n"
+    },
+    {
+      "techniqueID": "T1578.001",
+      "color": "#77D9C7",
+      "comment": "100006 · Proxmox · niveau 7 · Création d’un instantané. Alerte réelle avec marquage.\n"
+    },
+    {
+      "techniqueID": "T1619",
+      "color": "#77D9C7",
+      "comment": "100007 · Garage S3 · niveau 6 · Listage du bucket refusé. Alerte réelle avec marquage.\n"
+    },
+    {
+      "techniqueID": "T1530",
+      "color": "#77D9C7",
+      "comment": "100008 · Garage S3 · niveau 8 · Lecture du document leurre. Alerte réelle avec marquage.\n100009 · Garage S3 · niveau 7 · Volume de lecture élevé. Alerte réelle avec marquage.\n"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{"pfa_source":"proxmox_task","pfa_action":"qmdelsnapshot","pfa_result":"OK","pfa_vm_id":"101","pfa_actor":"test@pve","pfa_origin":"synthetic"}
+{"pfa_source":"proxmox_task","pfa_action":"qmdelsnapshot","pfa_result":"ERROR","pfa_vm_id":"101","pfa_actor":"test@pve","pfa_origin":"synthetic"}
+{"pfa_source":"proxmox_task","pfa_action":"qmdelsnapshot","pfa_result":"OK","pfa_vm_id":"102","pfa_actor":"test@pve","pfa_origin":"synthetic"}
+{"pfa_source":"proxmox_task","pfa_action":"qmsnapshot","pfa_result":"OK","pfa_vm_id":"101","pfa_actor":"test@pve","pfa_origin":"synthetic"}

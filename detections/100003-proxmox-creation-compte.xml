@@ -1,0 +1,13 @@
+<group name="pfa,proxmox,account_creation,">
+  <rule id="100003" level="5">
+    <if_sid>31100,31108</if_sid>
+    <location type="pcre2">/var/log/pveproxy/access\.log$</location>
+    <protocol>^POST$</protocol>
+    <url type="pcre2">^/api2/extjs/access/users$</url>
+    <id>^200$</id>
+    <description>Création de compte acceptée par l’interface web Proxmox.</description>
+    <mitre>
+      <id>T1136</id>
+    </mitre>
+  </rule>
+</group>

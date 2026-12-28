@@ -1,0 +1,59 @@
+.env
+.env.*
+!.env.example
+*.iso
+*.vdi
+*.vmdk
+*.qcow2
+*.ova
+*.pem
+*.key
+*.pfx
+*.tfstate*
+wazuh-install-files.tar
+local/
+__pycache__/
+
+# Fichiers temporaires et rapports
+/tmp/
+/output/
+
+# Bases de donnees SQLite
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Secrets et identifiants
+*.secret
+*.token
+api-token
+pfa-api-token
+credentials.json
+secrets.yml
+secrets.yaml
+id_rsa
+id_ed25519
+
+# Python
+.venv/
+venv/
+*.pyc
+
+# Journaux operationnels
+*.log
+*.jsonl
+
+# Journaux synthetiques de test
+!tests/fixtures/*.log
+!tests/fixtures/*.jsonl
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Configuration locale
+/ansible/inventory.yml
+/ansible/inventory.local.yml
+*.p12

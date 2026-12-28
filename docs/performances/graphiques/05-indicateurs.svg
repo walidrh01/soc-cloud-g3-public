@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1280" height="720" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1280" height="720"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-720)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1280" height="720" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="58" y="676" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 18px;fill: rgb(14%,32%,77%); stroke:none;" transform="translate(0,1352) scale(1,-1)">SOC CLOUD   /   PFA G3</text>
+			<text x="312" y="676" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 18px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,1352) scale(1,-1)">BILAN DES ESSAIS</text>
+			<text x="1144.8935546875" y="676" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 18px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,1352) scale(1,-1)">05   /   05</text>
+			<path d="M 58,658 L 1222,658 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="56" y="602" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 40px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,1204) scale(1,-1)">Wazuh a détecté les 9 opérations attendues</text>
+			<text x="58" y="560" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 23px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,1120) scale(1,-1)">Les mesures portent sur trois lectures du leurre, trois créations et trois suppressions d’instantanés.</text>
+			<rect x="58" y="481" width="1164" height="48" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,14%,25%); fill-rule: evenodd;"/>
+			<text x="78" y="497" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 21px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,994) scale(1,-1)">Indicateur</text>
+			<text x="518" y="497" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 21px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,994) scale(1,-1)">Résultat</text>
+			<text x="775" y="497" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 21px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,994) scale(1,-1)">Périmètre de la mesure</text>
+			<rect x="58" y="431" width="1164" height="50" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,95%,98%); fill-rule: evenodd;"/>
+			<text x="78" y="448" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 21px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,896) scale(1,-1)">Opérations détectées</text>
+			<text x="518" y="448" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 23px;fill: rgb(0%,49%,46%); stroke:none;" transform="translate(0,896) scale(1,-1)">9 sur 9</text>
+			<text x="775" y="448" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 20px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,896) scale(1,-1)">3 scénarios, 3 essais chacun</text>
+			<text x="78" y="398" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 21px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,796) scale(1,-1)">Faux positifs observés</text>
+			<text x="518" y="398" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 23px;fill: rgb(0%,49%,46%); stroke:none;" transform="translate(0,796) scale(1,-1)">0 sur 3</text>
+			<text x="775" y="398" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 20px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,796) scale(1,-1)">Lectures du document témoin S3</text>
+			<rect x="58" y="331" width="1164" height="50" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,95%,98%); fill-rule: evenodd;"/>
+			<text x="78" y="348" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 21px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,696) scale(1,-1)">Délai moyen de détection (MTTD)</text>
+			<text x="518" y="348" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 23px;fill: rgb(0%,49%,46%); stroke:none;" transform="translate(0,696) scale(1,-1)">14,6 s</text>
+			<text x="775" y="348" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 20px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,696) scale(1,-1)">9 opérations S3 et Proxmox</text>
+			<text x="78" y="298" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 21px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,596) scale(1,-1)">Tickets créés automatiquement</text>
+			<text x="518" y="298" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 23px;fill: rgb(0%,49%,46%); stroke:none;" transform="translate(0,596) scale(1,-1)">3 sur 3</text>
+			<text x="775" y="298" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 20px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,596) scale(1,-1)">Alertes de lecture du leurre S3</text>
+			<rect x="58" y="231" width="1164" height="50" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,95%,98%); fill-rule: evenodd;"/>
+			<text x="78" y="248" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 21px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,496) scale(1,-1)">Délai moyen entre alerte et ticket</text>
+			<text x="518" y="248" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 23px;fill: rgb(0%,49%,46%); stroke:none;" transform="translate(0,496) scale(1,-1)">5,9 s</text>
+			<text x="775" y="248" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 20px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,496) scale(1,-1)">Tickets INC-0004 à INC-0006</text>
+			<text x="78" y="198" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 21px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,396) scale(1,-1)">Délai moyen entre lecture et ticket</text>
+			<text x="518" y="198" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 23px;fill: rgb(0%,49%,46%); stroke:none;" transform="translate(0,396) scale(1,-1)">7,0 s</text>
+			<text x="775" y="198" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 20px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,396) scale(1,-1)">Tickets INC-0004 à INC-0006</text>
+			<rect x="58" y="131" width="1164" height="50" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,95%,98%); fill-rule: evenodd;"/>
+			<text x="78" y="148" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 21px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,296) scale(1,-1)">Temps de résolution observé</text>
+			<text x="518" y="148" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 23px;fill: rgb(0%,49%,46%); stroke:none;" transform="translate(0,296) scale(1,-1)">28 min 07 s</text>
+			<text x="775" y="148" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 20px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,296) scale(1,-1)">INC-0002, un seul ticket résolu</text>
+			<path d="M 58,115 L 1222,115 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="58" y="73" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 22px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,146) scale(1,-1)">Les résultats décrivent les essais du laboratoire. Un seul ticket résolu ne suffit pas à estimer un délai habituel.</text>
+			<text x="58" y="31" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 17px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,62) scale(1,-1)">Sources : journaux S3 et Proxmox, alertes Wazuh et historique SQLite des 17 et 18 décembre 2026.</text>
+		</g>
+	</g>
+</svg>

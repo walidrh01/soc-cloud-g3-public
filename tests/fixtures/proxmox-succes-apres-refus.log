@@ -1,0 +1,8 @@
+Dec 17 12:00:00 pve-lab pvedaemon[12501]: <serie-test@pve> successful auth for user 'serie-test@pve'
+Dec 17 12:00:01 pve-lab pvedaemon[12501]: authentication failure; rhost=::ffff:192.0.2.20 user=serie-test@pve msg=refus synthetique
+Dec 17 12:00:02 pve-lab pvedaemon[12501]: authentication failure; rhost=::ffff:192.0.2.20 user=serie-test@pve msg=refus synthetique
+Dec 17 12:00:03 pve-lab pvedaemon[12501]: authentication failure; rhost=::ffff:192.0.2.20 user=serie-test@pve msg=refus synthetique
+Dec 17 12:00:04 pve-lab pvedaemon[12501]: authentication failure; rhost=::ffff:192.0.2.20 user=serie-test@pve msg=refus synthetique
+Dec 17 12:00:05 pve-lab pvedaemon[12501]: authentication failure; rhost=::ffff:192.0.2.20 user=serie-test@pve msg=refus synthetique
+Dec 17 12:00:06 pve-lab pvedaemon[12501]: <autre-test@pve> successful auth for user 'autre-test@pve'
+Dec 17 12:00:07 pve-lab pvedaemon[12501]: <serie-test@pve> successful auth for user 'serie-test@pve'

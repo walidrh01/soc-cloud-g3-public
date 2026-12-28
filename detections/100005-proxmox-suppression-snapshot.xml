@@ -1,0 +1,13 @@
+<group name="pfa,proxmox,">
+  <rule id="100005" level="8">
+    <decoded_as>json</decoded_as>
+    <field name="pfa_source">^proxmox_task$</field>
+    <field name="pfa_action">^qmdelsnapshot$</field>
+    <field name="pfa_result">^OK$</field>
+    <field name="pfa_vm_id">^101$</field>
+    <description>Suppression réussie d’un instantané sur la VM $(pfa_vm_id) par $(pfa_actor).</description>
+    <mitre>
+      <id>T1490</id>
+    </mitre>
+  </rule>
+</group>

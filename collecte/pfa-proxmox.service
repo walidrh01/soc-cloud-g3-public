@@ -1,0 +1,14 @@
+[Unit]
+Description=Collecte des instantanés Proxmox pour Wazuh
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+UMask=0077
+LoadCredential=api-token:/etc/pfa-proxmox/api-token
+ExecStart=/usr/local/bin/pfa-proxmox-snapshots --ca /etc/pfa-proxmox/pve-root-ca.pem --token-file %d/api-token
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/log/pfa-proxmox.jsonl

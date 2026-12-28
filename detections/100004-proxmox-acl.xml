@@ -1,0 +1,13 @@
+<group name="pfa,proxmox,acl,">
+  <rule id="100004" level="7">
+    <if_sid>31100,31108</if_sid>
+    <location type="pcre2">/var/log/pveproxy/access\.log$</location>
+    <protocol>^PUT$</protocol>
+    <url type="pcre2">^/api2/(?:extjs|json)/access/acl/?(?:\?.*)?$</url>
+    <id>^200$</id>
+    <description>Demande de modification des permissions Proxmox depuis $(srcip) (HTTP 200).</description>
+    <mitre>
+      <id>T1098</id>
+    </mitre>
+  </rule>
+</group>

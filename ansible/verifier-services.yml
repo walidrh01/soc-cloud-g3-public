@@ -1,0 +1,36 @@
+---
+- name: Contrôler les services et les minuteries du laboratoire
+  hosts: lab
+  gather_facts: false
+  become: false
+  vars:
+    unites:
+      soc:
+        - wazuh-manager.service
+        - wazuh-indexer.service
+        - wazuh-dashboard.service
+        - filebeat.service
+        - pfa-proxmox.timer
+        - pfa-tickets-web.service
+        - pfa-tickets-collect.timer
+      pve-lab:
+        - pvedaemon.service
+        - pveproxy.service
+        - wazuh-agent.service
+      data:
+        - garage.service
+        - nginx.service
+        - wazuh-agent.service
+        - pfa-s3-volume.timer
+  tasks:
+    - name: Vérifier que chaque unité systemd est active
+      ansible.builtin.command:
+        argv:
+          - systemctl
+          - is-active
+          - "{{ item }}"
+      loop: "{{ unites[inventory_hostname] }}"
+      register: controle
+      changed_when: false
+      check_mode: false
+      failed_when: controle.rc != 0 or controle.stdout != 'active'

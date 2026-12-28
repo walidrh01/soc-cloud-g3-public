@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1280" height="720" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1280" height="720"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-720)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1280" height="720" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="58" y="676" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 18px;fill: rgb(14%,32%,77%); stroke:none;" transform="translate(0,1352) scale(1,-1)">SOC CLOUD   /   PFA G3</text>
+			<text x="312" y="676" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 18px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,1352) scale(1,-1)">GARAGE S3</text>
+			<text x="1144.8935546875" y="676" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 18px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,1352) scale(1,-1)">02   /   05</text>
+			<path d="M 58,658 L 1222,658 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="56" y="602" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 40px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,1204) scale(1,-1)">La création du ticket prend de 2 à 13 s après la lecture</text>
+			<text x="58" y="560" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 23px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,1120) scale(1,-1)">Pour les trois lectures du leurre, Wazuh déclenche une alerte puis le collecteur crée un ticket dans SQLite.</text>
+			<rect x="58" y="500" width="17" height="17" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,46%); fill-rule: evenodd;"/>
+			<text x="86" y="502" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,1004) scale(1,-1)">Lecture → alerte</text>
+			<rect x="310" y="500" width="17" height="17" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<text x="338" y="502" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 20px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,1004) scale(1,-1)">Alerte → ticket</text>
+			<text x="1003.7783203125" y="502" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,1004) scale(1,-1)">Durée totale en secondes</text>
+			<path d="M 323,474 L 323,185 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="317.87890625" y="154" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,308) scale(1,-1)">0</text>
+			<path d="M 443,474 L 443,185 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="437.87890625" y="154" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,308) scale(1,-1)">2</text>
+			<path d="M 563,474 L 563,185 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="557.87890625" y="154" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,308) scale(1,-1)">4</text>
+			<path d="M 683,474 L 683,185 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="677.87890625" y="154" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,308) scale(1,-1)">6</text>
+			<path d="M 803,474 L 803,185 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="797.87890625" y="154" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,308) scale(1,-1)">8</text>
+			<path d="M 923,474 L 923,185 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="912.7578125" y="154" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,308) scale(1,-1)">10</text>
+			<path d="M 1043,474 L 1043,185 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="1032.7578125" y="154" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,308) scale(1,-1)">12</text>
+			<path d="M 1163,474 L 1163,185 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="1152.7578125" y="154" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,308) scale(1,-1)">14</text>
+			<text x="58" y="433" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 24px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,866) scale(1,-1)">INC-0004</text>
+			<text x="58" y="404" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,808) scale(1,-1)">1,42 s + 4,58 s</text>
+			<rect x="323" y="407" width="85.19999999999999" height="44" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,46%); fill-rule: evenodd;"/>
+			<rect x="408.2" y="407" width="274.8" height="44" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<text x="696.0" y="421" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 26px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,842) scale(1,-1)">6 s</text>
+			<text x="58" y="333" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 24px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,666) scale(1,-1)">INC-0005</text>
+			<text x="58" y="304" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,608) scale(1,-1)">1,43 s + 0,57 s</text>
+			<rect x="323" y="307" width="85.80000000000001" height="44" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,46%); fill-rule: evenodd;"/>
+			<rect x="408.8" y="307" width="34.19999999999999" height="44" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<text x="456.0" y="321" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 26px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,642) scale(1,-1)">2 s</text>
+			<text x="58" y="233" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 24px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,466) scale(1,-1)">INC-0006</text>
+			<text x="58" y="204" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,408) scale(1,-1)">0,43 s + 12,57 s</text>
+			<rect x="323" y="207" width="25.80000000000001" height="44" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,46%); fill-rule: evenodd;"/>
+			<rect x="348.8" y="207" width="754.2" height="44" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<text x="1116.0" y="221" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 26px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,442) scale(1,-1)">13 s</text>
+			<path d="M 58,115 L 1222,115 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="58" y="73" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 22px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,146) scale(1,-1)">En moyenne, Wazuh détecte la lecture en 1,1 s. Le ticket apparaît 5,9 s plus tard, soit 7 s au total.</text>
+			<text x="58" y="31" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 17px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,62) scale(1,-1)">Source : Nginx, Wazuh et SQLite, 18 décembre 2026. Les heures de lecture et de création sont précises à la seconde.</text>
+		</g>
+	</g>
+</svg>

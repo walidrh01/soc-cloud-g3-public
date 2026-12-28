@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1280" height="720" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1280" height="720"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-720)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1280" height="720" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="58" y="676" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 18px;fill: rgb(14%,32%,77%); stroke:none;" transform="translate(0,1352) scale(1,-1)">SOC CLOUD   /   PFA G3</text>
+			<text x="312" y="676" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 18px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,1352) scale(1,-1)">DÉTECTION EN LABORATOIRE</text>
+			<text x="1147.64453125" y="676" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 18px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,1352) scale(1,-1)">01   /   05</text>
+			<path d="M 58,658 L 1222,658 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="56" y="602" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 40px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,1204) scale(1,-1)">Wazuh détecte la lecture du leurre en 1,1 s en moyenne</text>
+			<text x="58" y="560" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 23px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,1120) scale(1,-1)">Délai entre la fin de chaque opération et l’alerte Wazuh, sur trois essais par scénario.</text>
+			<text x="58" y="500" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 17px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,1000) scale(1,-1)">ÉVÉNEMENT</text>
+			<text x="415" y="500" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 17px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,1000) scale(1,-1)">DÉLAI MOYEN EN SECONDES</text>
+			<text x="1025" y="500" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 17px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,1000) scale(1,-1)">MIN. À MAX.</text>
+			<path d="M 415,476 L 415,183 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="409.87890625" y="150" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,300) scale(1,-1)">0</text>
+			<path d="M 497.5,476 L 497.5,183 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="492.37890625" y="150" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,300) scale(1,-1)">5</text>
+			<path d="M 580,476 L 580,183 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="569.7578125" y="150" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,300) scale(1,-1)">10</text>
+			<path d="M 662.5,476 L 662.5,183 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="652.2578125" y="150" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,300) scale(1,-1)">15</text>
+			<path d="M 745,476 L 745,183 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="734.7578125" y="150" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,300) scale(1,-1)">20</text>
+			<path d="M 827.5,476 L 827.5,183 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="817.2578125" y="150" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,300) scale(1,-1)">25</text>
+			<path d="M 910,476 L 910,183 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="899.7578125" y="150" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 19px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,300) scale(1,-1)">30</text>
+			<text x="58" y="430" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 23px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,860) scale(1,-1)">Lecture du leurre S3</text>
+			<text x="58" y="402" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 18px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,804) scale(1,-1)">Garage S3   /   100008</text>
+			<rect x="415" y="405" width="18.04000000000002" height="42" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,46%); fill-rule: evenodd;"/>
+			<text x="447.04" y="418" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 25px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,836) scale(1,-1)">1,1 s</text>
+			<text x="1025" y="419" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 21px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,838) scale(1,-1)">0,4 à 1,4 s</text>
+			<text x="58" y="332" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 23px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,664) scale(1,-1)">Suppression d’un instantané</text>
+			<text x="58" y="304" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 18px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,608) scale(1,-1)">Proxmox   /   100005</text>
+			<rect x="415" y="307" width="231.60500000000002" height="42" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<text x="660.605" y="320" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 25px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,640) scale(1,-1)">14,0 s</text>
+			<text x="1025" y="321" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 21px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,642) scale(1,-1)">13,0 à 15,1 s</text>
+			<text x="58" y="234" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 23px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,468) scale(1,-1)">Création d’un instantané</text>
+			<text x="58" y="206" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 18px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,412) scale(1,-1)">Proxmox   /   100006</text>
+			<rect x="415" y="209" width="473.44000000000005" height="42" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,32%,77%); fill-rule: evenodd;"/>
+			<text x="902.44" y="222" style="font-family: Segoe UI, sans-serif; font-weight: 700; font-size: 25px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,444) scale(1,-1)">28,7 s</text>
+			<text x="1025" y="223" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 21px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,446) scale(1,-1)">28,0 à 29,1 s</text>
+			<path d="M 58,115 L 1222,115 Z" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="58" y="73" style="font-family: Segoe UI, sans-serif; font-weight: 600; font-size: 22px;fill: rgb(6%,14%,25%); stroke:none;" transform="translate(0,146) scale(1,-1)">Le collecteur Proxmox interroge l’API environ toutes les 30 s. Le moment de l’opération influe sur le délai.</text>
+			<text x="58" y="31" style="font-family: Segoe UI, sans-serif; font-weight: 400; font-size: 17px;fill: rgb(25%,36%,46%); stroke:none;" transform="translate(0,62) scale(1,-1)">Source : journaux Garage S3, API Proxmox et alertes Wazuh du 18 décembre 2026. Horodatage source à la seconde.</text>
+		</g>
+	</g>
+</svg>

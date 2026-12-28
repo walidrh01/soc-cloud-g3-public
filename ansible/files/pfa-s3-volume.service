@@ -1,0 +1,10 @@
+[Unit]
+Description=Calcul du volume de lecture Garage par minute
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/pfa-s3-volume
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/log/pfa-s3-volume.jsonl
